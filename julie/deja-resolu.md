@@ -94,7 +94,7 @@ Ce qui a aidé : reconnecter Claude à la main.
 3. Puis colle : & "$env:USERPROFILE\.local\bin\claude.exe" auth status → tu dois voir "loggedIn": true.
 4. Retourne dans le studio et renvoie tes retours.
 Sur Mac, plus simple : « ⚙ Réglages » → « Me connecter à Claude ».
-Toujours bloqué : capture d'écran à Laura.
+Toujours bloqué : redis-moi ce que tu vois (envoie-moi une capture ici, dans la bulle) et on cherche ensemble.
 Mots-clés : connecte-toi, connexion claude, me connecter, login, retours ne partent pas
 
 ## Le téléchargement échoue dans PowerShell (wifi pourtant bon)
@@ -111,7 +111,7 @@ Le dossier du kit a été décompressé. Il faut le laisser en .zip (the-crea-la
 Mots-clés : je ne trouve pas le kit, zip, décompressé, installation mac, dossier
 
 ## Mon Mac est trop vieux pour installer Claude
-Claude a besoin d'un Mac de 2017 ou plus récent (avec un macOS récent), ou d'un PC sous Windows 10 ou 11. La version navigateur de Claude ne suffit pas pour The Crea Lab. Si tu as un autre ordinateur, on installe dessus. Sinon, écris à Laura : elle voit avec toi.
+Claude a besoin d'un Mac de 2017 ou plus récent (avec un macOS récent), ou d'un PC sous Windows 10 ou 11. La version navigateur de Claude ne suffit pas pour The Crea Lab. Si tu as un autre ordinateur, on installe dessus.
 Mots-clés : vieux mac, macos, mise à jour impossible, ancien ordinateur, compatible
 
 ## Qu'est-ce que je dois payer en plus ?
@@ -146,9 +146,9 @@ Mots-clés : pas filmer, visage, caméra, voix off, timide
 Une licence = une personne. Tu peux l'installer sur tous TES ordinateurs et monter les vidéos de tes clientes. Ton assistante, ton associée ou une amie a besoin de sa propre licence.
 Mots-clés : licence, assistante, partager, plusieurs ordinateurs
 
-## Et après le mois d'accompagnement, pour demander conseil ?
-Le SOS technique de Schoolmaker s'arrête le 9 décembre 2026. Après, Julie (cette bulle dans ton studio) reste là pour toutes tes questions sur le studio, et LOU pour tes idées. Pour une question sur ton accès, un paiement ou un remboursement, écris à Laura.
-Mots-clés : après décembre, fin accompagnement, fin du SOS, 9 décembre, support, aide, conseils
+## Et après le mois d'accompagnement, pour demander conseil ? (un bug, un problème)
+Depuis le 9 décembre 2026, le canal SOS technique de Schoolmaker est fermé et Laura n'est plus disponible pour répondre aux bugs ni aux problèmes techniques. Julie (cette bulle dans ton studio) est là pour tout le studio, et LOU pour tes idées. Julie ne t'envoie plus ni au SOS ni à Laura pour un bug : elle cherche avec toi jusqu'au bout (une capture dans la bulle, réessayer, demander à Julie « j'ai la dernière version ? », relancer le studio en écrivant « ouvre mon studio » dans Claude). Seule exception : ton accès, un paiement ou un remboursement → écris à Laura.
+Mots-clés : après décembre, fin accompagnement, fin du SOS, 9 décembre, support, aide, conseils, bug, laura, contacter, sos technique, problème, ça ne marche pas
 
 ## Remboursement, paiement, accès, code promo
 Julie ne décide rien là-dessus : écris à Laura, avec ce que tu as déjà essayé.
